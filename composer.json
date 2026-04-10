@@ -1,0 +1,8 @@
+{
+    "name": "lenovo/slim-php",
+    "require": {
+        "slim/psr7": "^1.8",
+        "php-di/php-di": "^7.1",
+        "slim/slim": "4.13"
+    }
+}
